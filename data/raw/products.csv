@@ -1,0 +1,5 @@
+product_id,product_name,category,price
+201,Laptop,Electronics,45000.0
+202,Mobile,Electronics,20000.0
+203,Chair,Furniture,3500.0
+204,Keyboard,Electronics,1500.0

@@ -1,0 +1,7 @@
+tenant_id,customer_id,customer_name,email,city
+T001,101,Amit,amit@example.com,Pune
+T001,102,Rahul,rahul@example.com,Mumbai
+T002,103,Priya,priya@example.com,Nashik
+T002,104,Sneha,sneha@example.com,Pune
+T001,105,,invalidemail,Pune
+T001,106,Neha,neha@example.com,Mumbai

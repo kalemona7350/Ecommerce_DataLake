@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Database files
+data/database/
+*.db
+*.sqlite
+
+# Generated processed data
+data/processed/
+
+# Logs
+*.log
+documentation/logs/
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db

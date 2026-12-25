@@ -1,0 +1,8 @@
+tenant_id,order_id,customer_id,order_amount,order_status
+T001,5001,101,2500.5,Completed
+T001,5002,102,3500.0,Pending
+T002,5003,103,1500.0,Completed
+T002,5004,104,4000.0,Completed
+T001,5006,101,-500,Completed
+T001,5007,999,2500,Completed
+T002,5006,105,7500,Pending
